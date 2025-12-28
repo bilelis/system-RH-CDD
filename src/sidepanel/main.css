@@ -1,0 +1,66 @@
+/* Main CSS for sidepanel */
+@import '../index.css';
+
+.sidepanel {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 300px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.sidepanel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidepanel-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.sidepanel-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidepanel-section {
+  padding: 12px 0;
+}
+
+.sidepanel-section-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  margin-bottom: 8px;
+}
+
+.sidepanel-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidepanel-item:last-child {
+  border-bottom: none;
+}
+
+.sidepanel-label {
+  font-size: 14px;
+  color: var(--foreground);
+}
+
+.sidepanel-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primary);
+}
